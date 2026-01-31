@@ -1,4 +1,12 @@
 
+*{
+  box-sizing: border-box;
+}
+
+html, body{
+  width: 100%;
+  overflow-x: hidden;
+}
 
 
 html{
@@ -7,7 +15,7 @@ html{
 
 body{
     font-family: 'Poppins', sans-serif;
-    background: black;
+    background: #161813;
     overflow-x: hidden;
 }
 
@@ -45,13 +53,12 @@ body{
 .link-item a{
     color: #fff;
     text-decoration: none;
-    padding: 40px;
+    padding: 20px;
 }
 
 .link-item:hover{
     transform: scale(1.2);
 }
-
 
 .hero-section{
     width: 100%;
@@ -62,8 +69,6 @@ body{
     align-items: center;
     color: #fff;
 }
-
-
 
 .hero-section-title{
     font-family: 'Roboto Slab', serif;
@@ -93,8 +98,6 @@ body{
     from { bottom: 10% }
     to { bottom: 8% }
 }
-
-
 
 .background{
     position: absolute;
@@ -350,6 +353,7 @@ body{
     right: -250px;
 }
 
+
 /* book now section */
 
 .book-section{
@@ -468,8 +472,6 @@ body{
     padding: 10px 0;
 }
 
-
-
 /* tab view */
 
 @media screen and (max-width: 996px) {
@@ -514,6 +516,7 @@ body{
 
 @media screen and (max-width:798px){
     .navbar{
+        padding: 10px 5vw;
         height: auto;
     }
 
@@ -574,10 +577,15 @@ body{
         display: none;
     }
     .bg-circle-2{
+         display: none;
         z-index: 2;
     }
     .book-now-img{
+        position: relative;
         width: 100%;
+        max-width: 100%;
+        right: 0;
+        left: 0;
         opacity: 0.3 !important;
     }
     .book-content{
@@ -589,4 +597,6 @@ body{
         width: 100%;
     }
 }
+
+
 
